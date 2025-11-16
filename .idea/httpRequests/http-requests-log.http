@@ -1,0 +1,18 @@
+GET http://localhost:8080/demo/di/setter
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-16T091506.200.json
+
+###
+
+GET http://localhost:8080/demo/di/constructor
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-16T091050.200.json
+
+###
+

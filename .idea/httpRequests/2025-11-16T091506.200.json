@@ -1,0 +1,16 @@
+{
+  "result": "Notification sent using available services",
+  "advantages": [
+    "✅ Optional dependencies (won't fail if missing)",
+    "✅ Can change dependencies at runtime",
+    "✅ Helps with circular dependencies"
+  ],
+  "disadvantages": [
+    "❌ Dependencies can be null",
+    "❌ Not immutable",
+    "❌ Object can be in invalid state"
+  ],
+  "description": "Use for optional dependencies",
+  "injectionType": "Setter Injection",
+  "when": "Only for truly optional dependencies"
+}

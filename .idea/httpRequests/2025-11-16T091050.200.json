@@ -1,0 +1,13 @@
+{
+  "result": "Payment processed for order 1234 price $100.00",
+  "advantages": [
+    "✅ Immutable (final fields)",
+    "✅ Required dependencies are clear",
+    "✅ Easy to test",
+    "✅ Prevents NullPointerException",
+    "✅ Detects circular dependencies"
+  ],
+  "description": "BEST PRACTICE - Use for required dependencies",
+  "injectionType": "Constructor Injection",
+  "when": "Always use for required dependencies"
+}
